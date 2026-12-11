@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARM RAP | Armenian Hip-Hop</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="#">ARM<span>RAP</span></a>
+  <nav>
+    <a href="#home">Գլխավոր</a>
+    <a href="#artists">Ռեփերներ</a>
+    <a href="#about">Մեր մասին</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">ARMENIAN HIP-HOP CULTURE</p>
+    <h1>ՀԱՅԿԱԿԱՆ<br><span>ՌԵՓ</span></h1>
+    <p>Հայկական ռեփի արտիստները, պատմությունները և լավագույն երգերը՝ մեկ վայրում։</p>
+    <a href="#artists" class="main-btn">ԲԱՑԱՀԱՅՏԵԼ</a>
+  </div>
+</section>
+
+<section class="artists-section" id="artists">
+  <div class="section-title">
+    <p>ՄԵՐ ԱՐՏԻՍՏՆԵՐԸ</p>
+    <h2>ՌԵՓԵՐՆԵՐ</h2>
+  </div>
+
+  <input type="text" id="search" placeholder="Փնտրել ռեփերի անունով...">
+
+  <div class="artist-grid" id="artistGrid">
+
+    <!-- Նոր ռեփերների նկարները -->
+    <div class="artist-card" data-artist="Lyov">
+      <img src="lyov.jpg" alt="Lyov">
+      <div class="artist-info">
+        <h3>Lyov</h3>
+        <p>Armenian Hip-Hop</p>
+      </div>
+    </div>
+
+    <div class="artist-card" data-artist="JLC">
+      <img src="jlc.jpg" alt="JLC">
+      <div class="artist-info">
+        <h3>JLC</h3>
+        <p>Armenian Rap</p>
+      </div>
+    </div>
+
+    <div class="artist-card" data-artist="Davo">
+      <img src="davo.jpg" alt="Davo">
+      <div class="artist-info">
+        <h3>Davo</h3>
+        <p>Armenian Hip-Hop</p>
+      </div>
+    </div>
+
+    <div class="artist-card" data-artist="Vrdo">
+      <img src="vrdo.jpg" alt="Vrdo">
+      <div class="artist-info">
+        <h3>Vrdo</h3>
+        <p>Armenian Hip-Hop</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>ARM RAP</h2>
+  <p>Կայք՝ նվիրված հայկական ռեփին և հիփ-հոփ մշակույթին։</p>
+</section>
+
+<footer>
+  <p>© 2026 ARM RAP — ALL RIGHTS RESERVED</p>
+</footer>
+
+<div class="modal" id="artistModal">
+  <div class="modal-content">
+    <button class="close" id="closeModal">×</button>
+    <img id="modalImage" src="" alt="">
+    <h2 id="modalName"></h2>
+    <p id="modalBio"></p>
+    <h3>Լավագույն երգերը</h3>
+    <div id="modalSongs"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
